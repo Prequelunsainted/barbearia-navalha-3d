@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navalha 3D · demonstração</title>
+<style>
+  body { margin: 0; background: #0a0a0b; color: #f4f2ee; font: 16px/1.5 Georgia, serif; }
+  #gl { position: fixed; inset: 0; width: 100%; height: 100%; }
+  #trilha { height: 300vh; }
+  p { position: fixed; bottom: 24px; left: 0; right: 0; margin: 0; text-align: center; color: #a3a19c; }
+</style>
+</head>
+<body>
+<canvas id="gl" role="img" aria-label="Navalha em 3D que abre conforme a página rola"></canvas>
+<div id="trilha"></div>
+<p>Role a página para abrir a navalha</p>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module" src="navalha.js"></script>
+</body>
+</html>
